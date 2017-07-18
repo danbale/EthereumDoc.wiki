@@ -10,4 +10,10 @@
 - [ruby-ethereum](https://github.com/cryptape/ruby-ethereum)
 - [ethereumH](http://blockapps.net)
 
+### Installation Instructions for geth
+- [Installation Instructions for Mac OS X](https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-Mac)
+- [Installation Instructions for Linux/Unix]
+  - [Ubuntu](https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-Ubuntu)
+  - [Arch](https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-Arch)
+  - [FreeBSD](https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-FreeBSD)
 
