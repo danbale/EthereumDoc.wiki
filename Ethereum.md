@@ -1,1 +1,1 @@
-Welcome to the EthereumDoc wiki!
+In this project we are going to see how to build a private network in ethereum with the client "Geth" and do a simple transaction using MIST Browser
