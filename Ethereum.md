@@ -9,7 +9,7 @@ The list of Clients that I found on the web are these:
 
 | Client| Language| Developers|
 | --- | :---: | --- |
-| [go-ethereum(Geth)](https://geth.ethereum.org/downloads/)| Go| [Ethereum Foundation](https://ethereum.org/foundation)|
+| go-ethereum(Geth)| Go| [Ethereum Foundation](https://ethereum.org/foundation)|
 | Parity | Rust	 | [Ethcore](https://parity.io)|
 | cpp-ethereum| C++| [Ethereum Foundation](https://ethereum.org/foundation)|
 | pyethapp| Python| [Ethereum Foundation](https://ethereum.org/foundation)|
