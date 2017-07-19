@@ -21,5 +21,22 @@ This function also turns on the private net where we are going to connect the Mi
 This function Bootstrap and initialize a new [genesis block](https://github.com/danbale/EthereumDoc/wiki/Genesis-Block).
 #
 
+##### Genesis block
 
-
+The genesis block that we are using in this example it looks like this: 
+```
+{
+    "config": {
+        "chainId": 20,
+        "homesteadBlock": 0,
+        "eip155Block": 0,
+        "eip158Block": 0
+    },
+    "difficulty": "0x400",
+    "gasLimit": "0x8000000",
+    "alloc": {
+    }
+}
+```
+For testing purposes we put a very low ```difficulty``` since we want to mine ether really fast, also a high ```gasLimit```.
+#
