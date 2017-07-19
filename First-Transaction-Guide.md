@@ -38,7 +38,7 @@ The genesis block that we are using in this example it looks like this:
     }
 }
 ```
-For testing purposes we put a very low ```difficulty``` since we want to mine ether really fast, also a high ```gasLimit```.
+For testing purposes we put a very low ```difficulty``` since we want to [mine](https://github.com/ethereum/wiki/wiki/Mining) ether really fast, also a high ```gasLimit```.
 
 >More info about [genesis block](https://github.com/danbale/EthereumDoc/wiki/Genesis-Block).
 ##
@@ -56,7 +56,7 @@ After that we need to attach an instance of ```geth```, the command to do that i
 
 ## Third Step
 
-Now that we have our ```geth instance ``` running on our private net we are going to open Mist browser and this one will automatically connect to our ```geth instance``` also will connect to the local private net running.
+Now that we have our ```geth instance ``` running on our private net we are going to open ```Mist browser``` and this one will automatically connect to our ```geth instance``` also will connect to the local private net running.
 
 
 
