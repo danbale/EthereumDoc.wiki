@@ -19,7 +19,7 @@ This function also turns on the private net where we are going to connect the Mi
 
 ### --init
 This function Bootstrap and initialize a new [genesis block](https://github.com/danbale/EthereumDoc/wiki/Genesis-Block).
-#
+
 
 ##### Genesis block
 
