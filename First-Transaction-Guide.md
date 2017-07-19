@@ -8,7 +8,7 @@ The first thing to do it's the local node(private net), so we need to open the C
 
 
 
-The instruction that we need it's ``` $geth --datadir.="dataAddress" --init "genesis.json"```
+The instruction that we need it's ```geth --datadir.="dataAddress" --init "genesis.json"```
 
 
 Here we can see 2 really important instructions, the first one is ```--datadir``` and the other one is ```--init```
