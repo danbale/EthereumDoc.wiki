@@ -1,5 +1,10 @@
 ## Basics
 
+### Ethereum
+- [Ethereum](https://github.com/danbale/EthereumDoc/wiki/Ethereum)
+- [Private Net Guide](https://github.com/danbale/EthereumDoc/wiki/First-Transaction-Guide)
+
+
 ### Ethereum Clients
 - [go-ethereum](https://geth.ethereum.org)
 - [Parity](https://parity.io)
