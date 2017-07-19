@@ -1,4 +1,4 @@
-### Download
+# Download
 
 First of all we need the [Geth client](https://geth.ethereum.org/downloads/) and [Mist Browser](https://github.com/ethereum/mist/releases), download and install them.
 
@@ -13,11 +13,11 @@ The instruction that we need it's ``` $geth --datadir.="dataAddress" --init "gen
 
 Here we can see 2 really important instructions, the first one is ```--datadir``` and the other one is ```--init```
 
-# --datadir
+### --datadir
 With this instruction we set the data directory for the databases and keystore, this is where all the information from the blockchain will be stored and the keystore is where the accounts of the private net will be stored.
 This function also turns on the private net where we are going to connect the Mist browser.
 
-# --init
+### --init
 This function Bootstrap and initialize a new [genesis block](https://github.com/danbale/EthereumDoc/wiki/Genesis-Block).
 #
 
@@ -39,4 +39,7 @@ The genesis block that we are using in this example it looks like this:
 }
 ```
 For testing purposes we put a very low ```difficulty``` since we want to mine ether really fast, also a high ```gasLimit```.
+
+>More info about [genesis block](https://github.com/danbale/EthereumDoc/wiki/Genesis-Block).
 #
+
