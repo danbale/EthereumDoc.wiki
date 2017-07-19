@@ -20,3 +20,7 @@ This is an example of how the genesis file looks like.
     }
 }
 ```
+
+```chainId``` - identifies the current chain and is used for replay protection. You should set it to a unique value for your private chain.
+
+homesteadBlock
