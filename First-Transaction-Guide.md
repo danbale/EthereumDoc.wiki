@@ -11,7 +11,11 @@ The first thing to do it's the local node(private net), so we need to open the C
 The instruction that we need it's ``` $geth --datadir "dataAddress" --init genesis.json```
 
 
-We see here 2 instructions that are really important for our private network, the first one is ```--datadir```
+Here we can see 2 really important instructions, the first one is ```--datadir``` and the other one is ```--init```
 
-# datadir
-With this instruction we set the data directory for the databases and keystore, this is where all the information from the blockchain will stock 
+# --datadir
+With this instruction we set the data directory for the databases and keystore, this is where all the information from the blockchain will be stored and the keystore is where the accounts of the private net will be stored.
+This function also turns on the private net where we are going to connect the Mist browser.
+
+# --init
+This function Bootstrap and initialize a new genesis block
