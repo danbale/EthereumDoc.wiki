@@ -2,7 +2,7 @@
 
 ### Ethereum
 - [Ethereum](https://github.com/danbale/EthereumDoc/wiki/Ethereum)
-- [Private Net Guide](https://github.com/danbale/EthereumDoc/wiki/First-Transaction-Guide)
+- [First Transaction Guide](https://github.com/danbale/EthereumDoc/wiki/First-Transaction-Guide)
 - [Genesis Block](https://github.com/danbale/EthereumDoc/wiki/Genesis-Block)
 
 
