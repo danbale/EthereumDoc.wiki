@@ -1,4 +1,5 @@
 ## Basics
+- Home
 
 ### Ethereum
 - [Ethereum](https://github.com/danbale/EthereumDoc/wiki/Ethereum)
