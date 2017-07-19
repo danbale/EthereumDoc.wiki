@@ -23,4 +23,12 @@ This is an example of how the genesis file looks like.
 
 ```chainId``` - identifies the current chain and is used for replay protection. You should set it to a unique value for your private chain.
 
-homesteadBlock
+```homesteadBlock``` - your chain won't be undergoing the switch to Homestead, so leave this as 0. 
+
+```eip155Block ``` - your chain won't be hard-forking for these changes, so leave as 0. 
+
+```eip158Block ``` - your chain won't be hard-forking for these changes, so leave as 0.
+
+```difficulty``` - A scalar value corresponding to the difficulty level applied during the nonce discovering of this block. It defines the mining Target, which can be calculated from the previous block’s difficulty level and the timestamp. The higher the difficulty, the statistically more calculations a Miner must perform to discover a valid block.
+
+```gasLimit``` - A scalar value equal to the current chain-wide limit of Gas expenditure per block. High in our case to avoid being limited by this threshold during tests. Note: this does not indicate that we should not pay attention to the Gas consumption of our Contracts.
