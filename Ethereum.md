@@ -5,7 +5,7 @@ In this project we are going to see how to build a private network in Ethereum w
 
 
 ## Clients
-The list of Clients that I found on the web are these:
+The list of different Clients that exists are these:
 
 | Client| Language| Developers|
 | --- | :---: | --- |
