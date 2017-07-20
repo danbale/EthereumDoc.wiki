@@ -59,7 +59,29 @@ After that we need to attach an instance of ```geth```, the command to do that i
 Now that we have our ```geth instance ``` running on our private net we are going to open ```Mist browser``` and this one will automatically connect to our ```geth instance``` also will connect to the local private net running.
 
 
+Once we have the ```Mist browser``` connected to the private net, we should now create 2 accounts, the main account and one secondary to make the transaction possible between 2 accounts. The ```Mist browser``` has an interface where we can interact easily and create the accounts, we just need the password and it will give us the address of the accounts.
 
+### Account
+One really important factor about accounts it's to remember the password because there is no way possible to recover your password, If you lose the password you use to encrypt your account, you will not be able to access that account. Repeat: **It is NOT possible to access your account without a password and there is no forgot my password option here. Do not forget it.**
 
+This is how the account address looks like: ```0xde0B245169a9FD93d5F28D9Ec85E60f4cb697BAu```
 
+> Note: This is not a real address, don't use it. For more information about [accounts.](https://github.com/ethereum/go-ethereum/wiki/Managing-your-accounts)
+
+##
+
+## Fourth Step
+Now that we have our accounts, we need to [mine](https://github.com/ethereum/wiki/wiki/Mining) some ether to be able to make the transaction.
+While mining A static block reward for the 'winning' block, consisting of exactly 5.0 Ether.
+
+Once the mining it's finished, we can make our transaction in the ```Mist browser```, we just going to need the address from the sender, the address from the receiver and the amount of ethers we want to send, then just type the password of the sender account.
+
+We start the mining with the command ````mine.start(1)```, we have to use it on the instance we started.
+I have some trouble with that command because it didn't start the mining, so I just had to indicate with this command ```miner.setEtherbase(eth.accounts[0])``` this chooses the main account to give it the ethers.
+> Learn more about [mining](https://github.com/ethereum/wiki/wiki/Mining)
+
+##
+## Final Step
+At this point we will have our transaction waiting to be confirmed, to complete that we must start mining again to make the confirmations about the transaction to complete it.
+With the same command we will be able to mine again ````mine.start(1)```
 ##
