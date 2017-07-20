@@ -83,5 +83,5 @@ I have some trouble with that command because it didn't start the mining, so I j
 ##
 ## Final Step
 At this point we will have our transaction waiting to be confirmed, to complete that we must start mining again to make the confirmations about the transaction to complete it.
-With the same command we will be able to mine again ````mine.start(1)```
+With the same command we will be able to mine again ```mine.start(1)```
 ##
