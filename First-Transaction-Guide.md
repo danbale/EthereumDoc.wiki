@@ -76,7 +76,7 @@ While mining A static block reward for the 'winning' block, consisting of exactl
 
 Once the mining it's finished, we can make our transaction in the ```Mist browser```, we just going to need the address from the sender, the address from the receiver and the amount of ethers we want to send, then just type the password of the sender account.
 
-We start the mining with the command ````mine.start(1)```, we have to use it on the instance we started.
+We start the mining with the command ```mine.start(1)```, we have to use it on the instance we started.
 I have some trouble with that command because it didn't start the mining, so I just had to indicate with this command ```miner.setEtherbase(eth.accounts[0])``` this chooses the main account to give it the ethers.
 > Learn more about [mining](https://github.com/ethereum/wiki/wiki/Mining)
 
