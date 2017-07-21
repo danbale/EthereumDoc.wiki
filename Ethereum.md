@@ -26,7 +26,7 @@ In this example we are going to use the Go-Ethereum client to make our first pri
 
 geth is the the command line interface for running a full ethereum node implemented in Go.
 
--[More info about geth](https://github.com/ethereum/go-ethereum)
+- [More info about geth](https://github.com/ethereum/go-ethereum)
 ### Capabilities 
 By installing and running geth, you can take part in the ethereum frontier live network and
 
