@@ -5,6 +5,7 @@
 - [First Transaction Guide](https://github.com/danbale/EthereumDoc/wiki/First-Transaction-Guide)
 - [Genesis Block](https://github.com/danbale/EthereumDoc/wiki/Genesis-Block)
 - [Gas](https://github.com/danbale/EthereumDoc/wiki/Gas)
+- [Alternative to mist](https://github.com/danbale/EthereumDoc/wiki/Alternatives-to-Mist)
 
 
 ### Ethereum Clients
