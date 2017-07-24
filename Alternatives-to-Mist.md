@@ -1,6 +1,6 @@
 # Introduction
 
-There are alot of ethereum wallets but here we will show you some alternatives to the one called Mist(the one we are using in the example).
+This is the best alterative to Mist(the one we are using in the example).
 
 
 
@@ -18,3 +18,8 @@ Parity comes with an extensive, in-built Ethereum Wallet and Dapp environment. I
 - Contract development, deployment and interaction environment.
 
 > More information about [Parity](https://github.com/paritytech)
+
+##
+#
+
+
